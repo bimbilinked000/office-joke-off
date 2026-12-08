@@ -1,3 +1,7 @@
+[![make.fun](https://make.fun/badge/u-pucuys-the-one-sentence-office-joke-off-58c79c87.svg)](https://make.fun/bounty/u-pucuys-the-one-sentence-office-joke-off-58c79c87)
+[![make.fun rank](https://make.fun/badge/u-pucuys-the-one-sentence-office-joke-off-58c79c87/bimbilinked000/office-joke-off/rank.svg)](https://make.fun/bounty/u-pucuys-the-one-sentence-office-joke-off-58c79c87)
+[![make.fun reward](https://make.fun/badge/u-pucuys-the-one-sentence-office-joke-off-58c79c87/bimbilinked000/office-joke-off/reward.svg)](https://make.fun/bounty/u-pucuys-the-one-sentence-office-joke-off-58c79c87)
+
 # The One-Sentence Office Joke-Off
 
 Entry for the make.fun bounty [The One-Sentence Office Joke-Off](https://make.fun/bounty/u-pucuys-the-one-sentence-office-joke-off-58c79c87).
